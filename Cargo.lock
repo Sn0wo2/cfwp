@@ -252,7 +252,7 @@ dependencies = [
  "sha3",
  "shadowsocks-crypto",
  "shake",
- "socksaddr",
+ "socksaddr 0.1.0",
  "tokio",
  "tokio-socks",
  "tokio-util",
@@ -694,6 +694,12 @@ dependencies = [
 ]
 
 [[package]]
+name = "hostname-validator"
+version = "1.1.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "f558a64ac9af88b5ba400d99b579451af0d39c6d360980045b91aac966d705e2"
+
+[[package]]
 name = "http"
 version = "1.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1019,7 +1025,7 @@ version = "0.0.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "5307376c4dda15fb751632df1f12add63f4918d0e5cf24ba42c791d2ae3ae3c1"
 dependencies = [
- "socksaddr",
+ "socksaddr 0.0.5",
 ]
 
 [[package]]
@@ -1032,7 +1038,7 @@ dependencies = [
  "futures-util",
  "h2mux-rs",
  "mux-cool-rs",
- "socksaddr",
+ "socksaddr 0.0.5",
  "tokio",
  "tokio-util",
  "tracing",
@@ -1452,6 +1458,16 @@ version = "0.0.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "2192ed0bbc633f39cce0e2171bdb3aec031825243457dfacbbccc96c586b4d28"
 dependencies = [
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "socksaddr"
+version = "0.1.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "7ced3e567c8389502933e8628254adc636cb2cf41d5df2f0c5aeadabd7968c1b"
+dependencies = [
+ "hostname-validator",
  "thiserror 2.0.21",
 ]
 
