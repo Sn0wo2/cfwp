@@ -60,7 +60,7 @@ worker = "0.9"
 shadowsocks-crypto = { version = "0.8", default-features = false, features = [
   "v1-aead",
 ] }
-socksaddr = "0.0.5"
+socksaddr = "0.1.0"
 tokio-socks = { version = "0.5.3", default-features = false, features = ["futures-io"] }
 
 [lints.rust]
