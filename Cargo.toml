@@ -21,7 +21,7 @@ acta = { version = "0.8.5", default-features = false, features = [
   "nerd",
   "wasm-console",
 ] }
-dns-over-websocket = "0.0.5"
+dns-over-websocket = "0.1.0"
 aes = "0.9"
 base64 = "0.23"
 chacha20poly1305 = "0.11"
